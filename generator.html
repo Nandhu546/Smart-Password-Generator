@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Generate a secure random password.">
+    <title>Smart Password Generator | Generator</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">S</span>
+            <span>Smart<span class="brand-accent">Pass</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button"
+                aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a class="active" href="generator.html">Generator</a>
+            <a href="guide.html">Guide</a>
+            <a href="about.html">About</a>
+            <a class="nav-cta" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <div class="page-intro">
+            <p class="eyebrow">PASSWORD WORKSHOP</p>
+            <h1>Smart Password <span>Generator</span></h1>
+            <p>Customize your settings and create a strong password instantly.</p>
+        </div>
+
+        <section class="generator-layout">
+            <div class="generator-card">
+                <div class="card-heading">
+                    <div>
+                        <p class="eyebrow">YOUR NEW PASSWORD</p>
+                        <h2>Generated password</h2>
+                    </div>
+                    <span class="secure-badge">● Secure</span>
+                </div>
+
+                <div class="password-output">
+                    <input id="passwordOutput" type="text" readonly
+                           placeholder="Click generate to begin"
+                           aria-label="Generated password">
+                    <button id="copyBtn" class="copy-btn" type="button"
+                            aria-label="Copy password" title="Copy password">
+                        Copy
+                    </button>
+                </div>
+
+                <div class="strength-row">
+                    <span id="strengthLabel">Not generated</span>
+                    <span id="strengthText">—</span>
+                </div>
+                <div class="strength-track">
+                    <span id="strengthBar"></span>
+                </div>
+
+                <div class="settings-block">
+                    <div class="setting-title">
+                        <label for="lengthSlider">Password length</label>
+                        <output id="lengthValue" for="lengthSlider">16</output>
+                    </div>
+                    <input id="lengthSlider" class="length-slider"
+                           type="range" min="4" max="64" value="16">
+                    <div class="range-labels">
+                        <span>4 characters</span>
+                        <span>64 characters</span>
+                    </div>
+                </div>
+
+                <div class="settings-block">
+                    <div class="setting-title">
+                        <span>Character types</span>
+                        <span class="muted">Choose at least one</span>
+                    </div>
+
+                    <div class="option-grid">
+                        <label class="option">
+                            <input type="checkbox" id="uppercase" checked>
+                            <span class="check-ui"></span>
+                            <span><b>Uppercase</b><small>A–Z</small></span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" id="lowercase" checked>
+                            <span class="check-ui"></span>
+                            <span><b>Lowercase</b><small>a–z</small></span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" id="numbers" checked>
+                            <span class="check-ui"></span>
+                            <span><b>Numbers</b><small>0–9</small></span>
+                        </label>
+
+                        <label class="option">
+                            <input type="checkbox" id="symbols" checked>
+                            <span class="check-ui"></span>
+                            <span><b>Symbols</b><small>! @ # $ %</small></span>
+                        </label>
+                    </div>
+                </div>
+
+                <p id="generatorError" class="error-message" role="alert"></p>
+
+                <button id="generateBtn" class="btn btn-primary generate-btn"
+                        type="button">
+                    ↻ Generate Password
+                </button>
+
+                <p class="privacy-note">
+                    🔒 Password generation happens in your browser.
+                    Your password is not sent to a server.
+                </p>
+            </div>
+
+            <aside class="tips-card">
+                <div class="tips-icon">✦</div>
+                <h2>Stronger passwords, safer accounts.</h2>
+                <p>Use a different password for every account. Longer passwords with a mix of character types are generally harder to guess.</p>
+                <ul>
+                    <li>Use 16 or more characters when possible.</li>
+                    <li>Avoid names, dates, and common phrases.</li>
+                    <li>Store passwords in a trusted password manager.</li>
+                </ul>
+                <a href="guide.html" class="text-link">Read password safety tips →</a>
+            </aside>
+        </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <footer class="site-footer">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">S</span>
+            <span>Smart<span class="brand-accent">Pass</span></span>
+        </a>
+        <p>© <span class="year"></span> Smart Password Generator.</p>
+        <div>
+            <a href="guide.html">Security Guide</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Password Generator | Contact</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">S</span>
+            <span>Smart<span class="brand-accent">Pass</span></span>
+        </a>
+        <button class="menu-toggle" type="button"
+                aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="generator.html">Generator</a>
+            <a href="guide.html">Guide</a>
+            <a href="about.html">About</a>
+            <a class="nav-cta active" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-main narrow">
+        <div class="page-intro">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h1>Contact <span>us</span></h1>
+            <p>Have feedback or a suggestion about this project? Send a message below.</p>
+        </div>
+
+        <section class="content-panel">
+            <form id="contactForm" class="contact-form">
+                <label for="contactName">Your Name</label>
+                <input id="contactName" name="name" type="text"
+                       placeholder="Enter your name" required>
+
+                <label for="contactEmail">Email Address</label>
+                <input id="contactEmail" name="email" type="email"
+                       placeholder="you@example.com" required>
+
+                <label for="contactMessage">Your Message</label>
+                <textarea id="contactMessage" name="message" rows="5"
+                          placeholder="Write your message..." required></textarea>
+
+                <button class="btn btn-primary" type="submit">
+                    Send Message →
+                </button>
+
+                <p id="contactFeedback" class="form-feedback" role="status">
+                    Demo form: messages are not sent to a server.
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">S</span>
+            <span>Smart<span class="brand-accent">Pass</span></span>
+        </a>
+        <p>© <span class="year"></span> Smart Password Generator.</p>
+        <div>
+            <a href="guide.html">Security Guide</a>
+            <a href="generator.html">Generator</a>
+        </div>
+    </footer>
+</body>
+</html>

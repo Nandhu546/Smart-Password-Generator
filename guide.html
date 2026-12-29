@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Password Generator | Guide</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">S</span>
+            <span>Smart<span class="brand-accent">Pass</span></span>
+        </a>
+        <button class="menu-toggle" type="button"
+                aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="generator.html">Generator</a>
+            <a class="active" href="guide.html">Guide</a>
+            <a href="about.html">About</a>
+            <a class="nav-cta" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-main narrow">
+        <div class="page-intro">
+            <p class="eyebrow">LEARN THE BASICS</p>
+            <h1>Password safety <span>guide</span></h1>
+            <p>A few simple habits can make your online accounts safer.</p>
+        </div>
+
+        <section class="content-panel">
+            <h2>What makes a password strong?</h2>
+            <p>A strong password is long, unique, and difficult for someone else to predict. Randomly generated passwords avoid common words and personal details.</p>
+
+            <div class="guide-points">
+                <article>
+                    <span>01</span>
+                    <div>
+                        <h3>Choose length</h3>
+                        <p>Use 16 or more characters when the service allows it.</p>
+                    </div>
+                </article>
+                <article>
+                    <span>02</span>
+                    <div>
+                        <h3>Mix character types</h3>
+                        <p>Include uppercase letters, lowercase letters, numbers, and symbols where supported.</p>
+                    </div>
+                </article>
+                <article>
+                    <span>03</span>
+                    <div>
+                        <h3>Never reuse passwords</h3>
+                        <p>Give every account its own password.</p>
+                    </div>
+                </article>
+                <article>
+                    <span>04</span>
+                    <div>
+                        <h3>Store them safely</h3>
+                        <p>Use a reputable password manager and enable multi-factor authentication when available.</p>
+                    </div>
+                </article>
+            </div>
+
+            <h2>How this generator works</h2>
+            <p>This project uses JavaScript and the browser Web Crypto API, including <code>crypto.getRandomValues()</code>, to obtain cryptographically strong random values. The Clipboard API is used for copying when browser permissions and security requirements allow it.</p>
+
+            <p class="resource-link">
+                Reference:
+                <a href="https://developer.mozilla.org/en-US/docs/Web/API/Clipboard_API"
+                   target="_blank" rel="noopener">
+                    MDN Web Docs – Clipboard API ↗
+                </a>
+            </p>
+
+            <a class="btn btn-primary" href="generator.html">
+                Create a Password →
+            </a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">S</span>
+            <span>Smart<span class="brand-accent">Pass</span></span>
+        </a>
+        <p>© <span class="year"></span> Smart Password Generator.</p>
+        <div>
+            <a href="generator.html">Generator</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </footer>
+</body>
+</html>
